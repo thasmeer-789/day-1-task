@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Day1_task": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
